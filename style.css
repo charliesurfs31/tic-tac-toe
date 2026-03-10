@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #c8f542;
+    font-family: 'Press Start 2P', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    letter-spacing: 6px;
+    color: #c8f542;
+    text-shadow: 0 0 12px #c8f542, 0 0 24px #c8f54266;
+}
+
+#status {
+    font-size: 0.55rem;
+    color: #ffffffcc;
+    letter-spacing: 1px;
+    min-height: 1.2em;
+    text-align: center;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 110px);
+    grid-template-rows: repeat(3, 110px);
+    gap: 5px;
+    background-color: #c8f542;
+    border: 4px solid #c8f542;
+    box-shadow: 0 0 20px #c8f54244;
+}
+
+.cell {
+    background-color: #0d0d0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.8rem;
+    cursor: pointer;
+    transition: background-color 0.1s;
+    user-select: none;
+}
+
+.cell:hover {
+    background-color: #1a1a1a;
+}
+
+.cell.x {
+    color: #ff5555;
+    text-shadow: 0 0 8px #ff555566;
+}
+
+.cell.o {
+    color: #55aaff;
+    text-shadow: 0 0 8px #55aaff66;
+}
+
+#reset-btn {
+    background: none;
+    border: 2px solid #c8f542;
+    color: #c8f542;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.55rem;
+    padding: 12px 22px;
+    cursor: pointer;
+    letter-spacing: 3px;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+#reset-btn:hover {
+    background-color: #c8f542;
+    color: #0d0d0d;
+}
